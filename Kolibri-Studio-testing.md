@@ -1,7 +1,7 @@
 This page contains information about testing the new and improved Kolibri Studio prior to its release. If you would like to participate in our testing program, please fill out [this form](https://forms.gle/C7UNyoeqwUs665gT8) to indicate your interest. We look forward to hearing your feedback!
 
 # Instructions
-**IMPORTANT: Changes made on the testing server won't affect the main Studio application, so please do not do any actual work while testing out the develop server!**
+**IMPORTANT: Changes made on the testing server won't affect the main Studio application, so please do not do any actual work while testing out the testing server!**
 
 Please do the following at the start of each round of testing:
 1. Sign on to our [testing server](https://develop.studio.learningequality.org/) (if you already have a Studio account, you should be able to use it here as well)
