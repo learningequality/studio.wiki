@@ -19,13 +19,13 @@ Please do the following at the start of each round of testing:
 ![Firefox indexeddb](https://user-images.githubusercontent.com/7447496/96168409-8c52ed80-0ed5-11eb-9ebf-852d2e644541.png)
 
 # How to submit feedback
-If you would like to give general feedback, please use the Give feedback form under the navigation drawer (click the ☰ icon in the upper left corner). If you encounter an issue and you do not receive a prompt to report the issue, please [file an issue on Github].(https://github.com/learningequality/studio/issues)
+If you would like to give general feedback, please use the Give feedback form under the navigation drawer (click the ☰ icon in the upper left corner). (https://github.com/learningequality/studio/issues)
 
 ![feedback form](https://user-images.githubusercontent.com/7447496/96168759-18651500-0ed6-11eb-8dfd-fa9c081fe8a6.png)
 
 # What's ready for testing
 We have completely revamped Kolibri Studio! This means that everything you see will be new and ready for testing. If you are looking for specific features to test, please consider one of the following items:
-* RTL language support
+* Right-to-left language support (e.g. Arabic)
 * Browsing the channel list page
 * Creating new channels
 * Creating collections
